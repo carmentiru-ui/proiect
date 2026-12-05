@@ -3,7 +3,7 @@
 Exemplu fictiv, pregătit pentru exercițiul de rezolvare a conflictelor.
 
 ## Sarcină de lucru
-
+Formuleaza un feedback formativ 
 Formulați un mesaj de feedback pentru un elev.
 
 ## Reflecție
